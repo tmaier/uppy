@@ -58,7 +58,7 @@
     "purest": "3.1.0",
     "redis": "3.0.2",
     "request": "2.88.0",
-    "semver": "6.3.0",
+    "semver": "5.7.2",
     "serialize-error": "^2.1.0",
     "tus-js-client": "1.8.0",
     "uuid": "3.3.3",
